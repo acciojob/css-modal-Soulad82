@@ -1,1 +1,20 @@
 /*  your css code here. If applicable */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* hidden by default */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  justify-content: center;
+  align-items: center;
+}
+
+/* white box */
+.modal-content {
+  background: #ffffff;
+  width: 400px;
+  border-radius: 6px
